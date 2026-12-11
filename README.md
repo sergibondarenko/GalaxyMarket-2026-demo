@@ -41,7 +41,7 @@ They also added a prestart hook in package.json that runs a script to force-kill
 
 4. The scammers are looking for sessions, ssh keys and crypto wallets. Here is how you can decrypt the cipher to obtain a link to the code they want to evaluate on a victim machine
 
-```
+```javascript
 const crypto = require("crypto");
 
 const KEY = Buffer.from(
