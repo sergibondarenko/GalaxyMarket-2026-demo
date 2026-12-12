@@ -63,3 +63,5 @@ const decrypted = Buffer.concat([
 
 console.log(decrypted.toString("utf8"));
 ```
+
+5. Find the disarmed trojan in https://github.com/sergibondarenko/GalaxyMarket-2026-demo/blob/main/trojan
