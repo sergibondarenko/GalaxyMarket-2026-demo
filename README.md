@@ -1,6 +1,4 @@
-# SoftGalaxy docs
-
-It is a trojan horse. Do not run the project!!!!!!!!!!!!!
+# ATTENTION! TROJAN HORSE. DO NOT RUN IT!!!!!!!!!!!!!!
 
 It is a React project. Here is how it works:
 
